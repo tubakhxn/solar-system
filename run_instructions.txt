@@ -1,0 +1,23 @@
+Run instructions (Windows / PowerShell):
+
+1. Create a Python 3.10+ virtual environment:
+   python -m venv .venv
+2. Activate it in PowerShell:
+   .\.venv\Scripts\Activate.ps1
+3. Install dependencies:
+   pip install -r requirements.txt
+4. Run the app:
+   python main.py
+
+Flags:
+  --demo-mode    Run scripted demo (no gestures required)
+
+Keyboard shortcuts (while running):
+  q : quit
+  s : save snapshot to output/snapshot_{timestamp}.png
+  r : reset system to initial configuration
+  d : toggle demo mode
+
+Notes:
+- If MediaPipe isn't working on Windows, ensure you have latest pip and wheel support.
+- To record the screen, use `scripts/record_demo.sh` with ffmpeg.

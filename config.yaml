@@ -1,0 +1,40 @@
+pinch_threshold: 0.05
+open_palm_threshold: 0.18
+rotate_threshold_deg_per_sec: 10
+zoom_threshold_px: 20
+history_length: 40
+process_width: 320
+ema_alpha: 0.35
+canvas:
+  width: 1280
+  height: 720
+initial_planets:
+  - name: Mercury
+    orbit_radius: 80
+    orbit_speed: 1.9
+    render_radius: 6
+    color: [200,180,150]
+  - name: Venus
+    orbit_radius: 120
+    orbit_speed: 1.2
+    render_radius: 8
+    color: [220,200,170]
+  - name: Earth
+    orbit_radius: 180
+    orbit_speed: 1.0
+    render_radius: 10
+    color: [100,140,220]
+  - name: Mars
+    orbit_radius: 230
+    orbit_speed: 0.8
+    render_radius: 8
+    color: [210,120,90]
+  - name: Jupiter
+    orbit_radius: 320
+    orbit_speed: 0.4
+    render_radius: 16
+    color: [200,160,120]
+camera:
+  scale: 1.0
+  min_scale: 0.4
+  max_scale: 2.0
